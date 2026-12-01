@@ -1,0 +1,23 @@
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.pocko-loading { display: grid; place-items: center; align-content: center; gap: 18px; min-height: 75dvh; padding: 24px; text-align: center; }
+.pocko-loading img { width: 72px; height: 72px; }
+.pocko-loading p { max-width: 34ch; }
+.pocko-notice { position: fixed; inset-inline: 16px; bottom: calc(90px + env(safe-area-inset-bottom)); margin-inline: auto; max-width: 440px; z-index: 80; border-radius: 14px; padding: 13px 16px; color: white; background: #181818; box-shadow: 0 9px 30px #18181822; font-size: .875rem; }
+.milo-conversation { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; gap: 14px; padding: 14px; margin-bottom: 14px; border-radius: 18px; background: #F5F5F5; }
+.milo-conversation p { margin: 0 0 5px; }
+.milo-conversation-avatar { display: grid; place-items: center; aspect-ratio: 1; border-radius: 99px; background: #DCD6FF; }
+.milo-conversation-avatar img { width: 85%; height: auto; }
+.milo-suggestions { display: flex; gap: 6px; flex-wrap: wrap; margin: 16px 0 10px; }
+.milo-suggestions button { padding: 6px 10px; min-height: 37px; border-radius: 100px; border: 1px solid #DCD6FF; color: #181818; background: #FFFFFF; font: inherit; font-size: .77rem; cursor: pointer; }
+.milo-suggestions button:hover { background: #DCD6FF; }
+.milo-form { display: flex; align-items: stretch; gap: 7px; }
+.milo-form label { flex: 1; min-width: 0; }
+.milo-form input { width: 100%; height: 100%; min-height: 44px; padding: 9px 12px; border: 1px solid #dedde2; border-radius: 12px; font: inherit; background: #FFFFFF; }
+.milo-form button { padding-inline: 12px; }
+.milo-voice-note { display: block; margin-top: 8px; color: #57545f; font-size: .79rem; }
+.milo-open-page { display: inline-flex; }
+.device-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 12px 0; }
+.device-row strong, .device-row p { display: block; }
+.device-row p { margin: 4px 0 0; color: #57545f; font-size: .85rem; }
+.device-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+@media (min-width: 880px) { .pocko-notice { inset-inline: auto 24px; bottom: 24px; } }

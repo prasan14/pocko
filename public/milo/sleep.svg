@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11 20 176 154" fill="#181818">
+  <title>Milo the otter</title>
+  <path d="M91 145C58 154 34 144 31 121c-2-13-13-12-15-2-4 26 18 49 53 49 19 0 36-5 45-12" fill="#96533E"/>
+  <path d="M64 122c0-23 13-41 35-41s33 16 37 40l4 21c0 15-14 20-40 20-26 0-43-6-41-20z" fill="#AB694F"/>
+  <path d="M74 134c0-16 9-27 25-27 17 0 25 11 25 27 0 12-9 19-25 19s-25-7-25-19z" fill="#F5D9B9"/>
+  <path d="M150 57h11l-11 12h11m2-30h9l-9 10h9" stroke="#5945E8" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="62" cy="45" r="16" fill="#AB694F"/>
+  <circle cx="132" cy="45" r="16" fill="#AB694F"/>
+  <circle cx="62" cy="45" r="8" fill="#D89476"/>
+  <circle cx="132" cy="45" r="8" fill="#D89476"/>
+  <path d="M51 65c0-23 19-37 46-37 28 0 47 14 47 37 0 24-16 40-47 40-30 0-46-16-46-40z" fill="#AB694F"/>
+  <path d="M57 82c0-10 11-16 24-16 7 0 13 3 16 7 4-4 10-7 17-7 13 0 24 6 24 16 0 14-17 23-41 23S57 96 57 82z" fill="#F5D9B9"/>
+  <path d="M90 77c0-3 4-4 8-4 5 0 9 1 9 4 0 4-5 7-9 7-4 0-8-3-8-7z" fill="#181818"/>
+  <path d="M74 67q6 7 12 0m20 0q6 7 12 0" stroke="#181818" fill="none" stroke-width="3" stroke-linecap="round"/><path d="M94 86q5 6 11 1" stroke="#181818" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <path d="M62 81h8m-7 6h9m53-6h8m-9 6h8" stroke="#96533E" stroke-opacity=".65" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M74 119q13 21 37 15m18-14-18 14" fill="none" stroke="#AB694F" stroke-width="14" stroke-linecap="round"/>
+  <path d="M69 152q-9 11 1 13h16q7-1 6-6m18 0q-1 5 6 6h16q10-2 1-13" fill="#96533E"/>
+</svg>
